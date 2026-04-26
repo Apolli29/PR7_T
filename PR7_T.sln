@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fibonacci", "Fibonacci\Fibonacci.csproj", "{BD54AE9E-FC66-4420-A193-C7F51694750E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Galaxies", "Galaxies\Galaxies.csproj", "{1AD7871F-D629-4D88-A16F-F94178C28366}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Letters", "Letters\Letters.csproj", "{4D658568-537B-42B4-B8B9-46312D27ACF4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD54AE9E-FC66-4420-A193-C7F51694750E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD54AE9E-FC66-4420-A193-C7F51694750E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD54AE9E-FC66-4420-A193-C7F51694750E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD54AE9E-FC66-4420-A193-C7F51694750E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1AD7871F-D629-4D88-A16F-F94178C28366}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AD7871F-D629-4D88-A16F-F94178C28366}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AD7871F-D629-4D88-A16F-F94178C28366}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AD7871F-D629-4D88-A16F-F94178C28366}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D658568-537B-42B4-B8B9-46312D27ACF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D658568-537B-42B4-B8B9-46312D27ACF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D658568-537B-42B4-B8B9-46312D27ACF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D658568-537B-42B4-B8B9-46312D27ACF4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
