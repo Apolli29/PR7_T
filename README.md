@@ -1,4 +1,4 @@
-# Практическая работа №7
+# Практическая работа №7 Демидова Аполлинария 
 
 ## Тема
 
@@ -16,8 +16,6 @@
 - `Galaxies`
 - `Letters`
 
-Во всех проектах, где это уместно, добавлены документирующие XML-комментарии на русском языке.
-
 ## Выполнение задания
 
 ### 1. Fibonacci
@@ -34,11 +32,17 @@
 
 - `5`
 
+- <img width="897" height="178" alt="done1" src="https://github.com/user-attachments/assets/5aa884c6-2282-4139-b209-bf4f77f17e3a" />
+
+
 Использованные средства отладки:
 
 - точка останова внутри метода `Fibonacci`;
 - пошаговое выполнение `Step Over`;
 - просмотр значений переменных `n1`, `n2`, `sum` и `i`;
+  
+- <img width="916" height="227" alt="Locals" src="https://github.com/user-attachments/assets/b71c4b34-e282-44b8-9ab9-bd8f9a614a01" />
+
 - окно `Locals`;
 - подсказки `Data Tips`.
 
@@ -68,11 +72,20 @@
 Использованные средства отладки:
 
 - точка останова в методе `IterateThroughList`;
+
+- <img width="1182" height="153" alt="ostanova" src="https://github.com/user-attachments/assets/d4884ca1-6696-47f9-8079-f4f2c8c11c5d" />
+
 - точка останова в конструкторе `GType`;
+
+- <img width="523" height="175" alt="ostanova1" src="https://github.com/user-attachments/assets/10485d2d-bd5c-4e70-b352-7a5641a785f0" />
+
 - `Step Into`;
 - `Step Over`;
 - просмотр значения параметра `type`;
 - повторный запуск после исправления.
+
+- <img width="482" height="232" alt="done2" src="https://github.com/user-attachments/assets/850da1db-df59-46dd-8a65-6b6b186b80b9" />
+
 
 ### 3. Letters
 
@@ -91,6 +104,9 @@
 Использованные средства отладки:
 
 - точки останова;
+  
+- <img width="697" height="97" alt="ostanova2" src="https://github.com/user-attachments/assets/85646de4-5b4b-472e-a2e5-c04853a5c0c5" />
+
 - `Step Over`;
 - `Step Into`;
 - `Step Out`;
@@ -98,17 +114,9 @@
 - окна `Autos`, `Locals`, `Watch`;
 - окно `Call Stack`.
 
+- <img width="412" height="277" alt="done3" src="https://github.com/user-attachments/assets/50a6dfb3-cf5c-4322-abd0-05f8eda174a9" />
+
+
 ## Вывод
 
-В ходе практической работы были применены основные средства отладки Microsoft Visual Studio: точки останова, пошаговое выполнение, просмотр значений переменных, анализ стека вызовов и повторный запуск приложения после внесения исправлений. Все примеры были отлажены по материалам Microsoft Learn.
-
-## Какие скриншоты нужно вставить
-
-1. `Fibonacci`: точка останова в цикле метода `Fibonacci`, где видны `n1`, `n2`, `sum`, `i`.
-2. `Fibonacci`: итоговый вывод `5` в консоли.
-3. `Galaxies`: точка останова на строке вывода `theGalaxy.GalaxyType.MyGType`.
-4. `Galaxies`: точка останова в конструкторе `GType` при значении `type = 'I'`.
-5. `Galaxies`: итоговый корректный вывод списка галактик в консоли.
-6. `Letters`: точка останова на строке `name += letters[i];` с открытым `Data Tip` или `Locals`.
-7. `Letters`: заход в метод `SendMessage` с открытым окном `Call Stack`.
-8. `Letters`: окно `Watch` со значениями `name` и `a[i]`.
+В ходе практической работы были применены основные средства отладки Microsoft Visual Studio: точки останова, пошаговое выполнение, просмотр значений переменных, анализ стека вызовов и повторный запуск приложения после внесения исправлений.
