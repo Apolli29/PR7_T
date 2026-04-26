@@ -5,6 +5,7 @@ namespace Fibonacci;
 /// <summary>
 /// Содержит пример отладки программы для вычисления числа Фибоначчи.
 /// </summary>
+
 internal static class Program
 {
     /// <summary>
