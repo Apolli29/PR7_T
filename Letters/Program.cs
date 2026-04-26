@@ -19,7 +19,6 @@ class ArrayExample
             a[i] = i + 1;
             SendMessage(name, a[i]);
         }
-
         Console.ReadKey();
     }
 
