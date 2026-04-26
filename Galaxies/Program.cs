@@ -96,7 +96,6 @@ namespace ConsoleApp_FirstApp
         /// Получает или задает строковое представление типа галактики.
         /// </summary>
         public object MyGType { get; set; }
-
         private enum Type
         {
             Spiral,
